@@ -4,7 +4,7 @@ Generate your first membrane kymograph in 5 minutes!
 
 ## Installing Membrane Kymograph Generator:
 
-- Please see [Installation Guide](Installation.md) or the [release page](https://github.com/tatsatb/membrane-kymograph-generator/releases) for detailed instructions on installing the application on your operating system. 
+- Please see [Installation Guide](Installation) or the [release page](https://github.com/tatsatb/membrane-kymograph-generator/releases) for detailed instructions on installing the application on your operating system. 
 
 - Briefly, for your spcific OS and architecture (x86_64 or ARM64):
   - **Windows**: Download and run the installer `.exe` file (If prompted by SmartScreen, click "More info" → "Run anyway").
