@@ -5,7 +5,7 @@
 * [QuickStart](QuickStart)
 
 ## Documentation
-* [Advanced Usage: Python API](Advanced-Usage-Python-API)
+* [Advanced Usage: Python API](Advanced-Usage:-Python-API)
 
 ## Support
 * [GitHub Repository](https://github.com/tatsatb/membrane-kymograph-generator)
