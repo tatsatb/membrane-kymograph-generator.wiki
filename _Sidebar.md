@@ -1,4 +1,4 @@
-# Membrane Kymograph Generator
+# Membrane Kymograph Generator Wiki
 
 * [QuickStart](QuickStart)
 * [Installation](Installation)
