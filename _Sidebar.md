@@ -1,5 +1,6 @@
 # Membrane Kymograph Generator Wiki
 
+* [Homepage](Homepage)
 * [QuickStart](QuickStart)
 * [Installation](Installation)
 * [Config File](Config-File) 
