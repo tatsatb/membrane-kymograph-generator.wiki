@@ -334,3 +334,4 @@ If no errors occur and the version number is printed, the installation was succe
 
 
 **Installation successful?** → [Quick Start Tutorial](QuickStart)
+**Questions? Something else?** → Please feel free to [open an issue](https://github.com/tatsatb/membrane-kymograph-generator/issues) or join the [Discussion Forum](https://github.com/tatsatb/membrane-kymograph-generator/discussions)

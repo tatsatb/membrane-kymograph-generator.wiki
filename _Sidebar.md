@@ -6,6 +6,6 @@
 
 
 ## More Links
-* [GitHub Repository](https://github.com/tatsatb/membrane-kymograph-generator)
+* [Source Code](https://github.com/tatsatb/membrane-kymograph-generator)
 * [Report Issues](https://github.com/tatsatb/membrane-kymograph-generator/issues)
 * [Discussions](https://github.com/tatsatb/membrane-kymograph-generator/discussions)
