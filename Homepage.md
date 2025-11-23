@@ -14,8 +14,8 @@ This page provides an overview of the documentation structure and quick links to
 ## User Guides
 
 - [GUI Functionalities](GUI-Overview) - Understanding the interface and all the features. 
-- [Input and Output Files](Input-Output-Files.md) - Supported formats and file handling. 
-- [Configuration Files](Configuration-Files.md) - Save and load your settings for reproducible analysis.
+- [Input and Output Files](Input-and-Output-Files) - Supported formats and file handling. 
+- [Configuration Files](Configuration-Files) - Save and load your settings for reproducible analysis.
 
 ## Advanced Topics
 
