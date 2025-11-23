@@ -73,7 +73,7 @@ You can either install from PyPI or install from the source by cloning the GitHu
 ### Method 1: EXE Installer (Recommended)
 
 1. **Download the installer**
-   - Go to [Releases](https://github.com/tatsatb/kymo-rewrite/releases/latest) page. 
+   - Go to [Releases](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) page. 
    - Download `membrane-kymograph-vX.X.X-windows-x64-installer.exe`.
 
 2. **Run the installer**
@@ -114,7 +114,7 @@ See Troubleshooting section above for common issues.
 ### Method 1: DMG Installer (Recommended)
 
 1. **Download the DMG**
-   - Go to [Releases](https://github.com/tatsatb/kymo-rewrite/releases/latest) page. 
+   - Go to [Releases](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) page. 
    - **Intel Macs**: `membrane-kymograph-vX.X.X-macos-x64.dmg`
    - **Apple Silicon**: `membrane-kymograph-vX.X.X-macos-arm64.dmg`
 
@@ -157,11 +157,11 @@ See Troubleshooting section above for common issues.
 
 **Most portable option** - runs on any standard Linux distribution out-of-the-box (including Ubuntu, Debian, Linux Mint, Pop!_OS, Fedora, ArchLinux, etc.). 
 
-Although this method does not integrate with the system menus out-of-the-box, you can mannually create your own desktop entry or just use a third-party tool like [[Gear Lever](https://github.com/mijorus/gearlever)] for one-click integrations. Alternatively, consider using the system-wide installation (Method 2) below.
+Although this method does not integrate with the system menus out-of-the-box, you can mannually create your own desktop entry or just use a third-party tool like [Gear Lever](https://github.com/mijorus/gearlever) for one-click integrations. Alternatively, consider using the system-wide installation (Method 2) below.
 
 
 1. **Download the AppImage**
-   - Go to [Releases](https://github.com/tatsatb/kymo-rewrite/releases/latest) page. 
+   - Go to [Releases](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) page. 
    - **x86_64**: `membrane-kymograph-vX.X.X-linux-x86_64.AppImage` (most users should choose this)
    - **ARM64**: `membrane-kymograph-vX.X.X-linux-aarch64.AppImage`
 
@@ -203,7 +203,7 @@ Although this method does not integrate with the system menus out-of-the-box, yo
 1. **Download and extract the tarball**
    ```bash
    # Instead of wget, you can also download via browser from the Releases page. Make sure to use the right filename in the command below.
-   wget https://github.com/tatsatb/kymo-rewrite/releases/download/vX.X.X/membrane-kymograph-vX.X.X-linux-x64.tar.gz
+   wget https://github.com/tatsatb/membrane-kymograph-generator/releases/download/vX.X.X/membrane-kymograph-vX.X.X-linux-x64.tar.gz
 
    # You can also use Archive Manager or similar tool to extract from the GUI desktop environment. 
    tar -xzf membrane-kymograph-vX.X.X-linux-x64.tar.gz
@@ -233,7 +233,7 @@ sudo ./uninstall.sh
 
 ### Method 3: Run from Tarball (No Installation)
 
-You can also download the tarball from the [Releases](https://github.com/tatsatb/kymo-rewrite/releases/latest) page (
+You can also download the tarball from the [Releases](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) page (
 filename should be `membrane-kymograph-vX.X.XX-linux-x64.tar.gz` or `membrane-kymograph-vX.X.XX-linux-arm64.tar.gz`). 
 
 Next, just extract and run. You can extract it with _Archive Manager/File Roller_ or similar tool and run it from any folder without installation.
