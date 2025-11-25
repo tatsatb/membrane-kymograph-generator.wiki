@@ -51,6 +51,9 @@ Simple layout of the main window can be represented as:
 
 ![GUI Main Window](/images/main-gui-init.png)
 
+![GUI Main Window](images/main-gui-init.png)
+
+![GUI Main Window](./images/main-gui-init.png)
 
 - During the processing, the preview area will update to show the current frame being processed, and the progress section will display real-time updates. The window title will also show the current frame number being processed. The screenshot below shows the GUI during processing:
 
