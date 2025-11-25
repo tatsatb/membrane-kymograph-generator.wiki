@@ -268,7 +268,13 @@ cd membrane-kymograph-vX.X.X-linux-x64
     sudo dnf install fuse fuse-libs
     ```
 
-   For other distributions, please refer to your distribution's package manager documentationor check AppImage documentation [here](https://github.com/AppImage/AppImageKit/wiki/fuse) and [here](https://docs.appimage.org/user-guide/troubleshooting/fuse.html) to install FUSE 2 .
+    For Arch Linux/Manjaro/etc.: 
+   
+    ```bash
+    sudo pacman -S fuse2
+    ```
+
+   For other distributions (or other issues with `fuse2`), please refer to your distribution's package manager documentation or check AppImage documentation [here](https://github.com/AppImage/AppImageKit/wiki/fuse) and [here](https://docs.appimage.org/user-guide/troubleshooting/fuse.html).
 
 2. **"GLIBC version too old" error:**
    - Your distribution is too old

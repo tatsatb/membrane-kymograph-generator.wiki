@@ -20,7 +20,9 @@ The Membrane Kymograph Generator supports the following input file formats:
 ### Mask Files:
 
   - Binary masks in TIFF format (.tif, .tiff)
-  - Masks should be single-channel binary images where the inside cells should be is marked as true (1/255) and the background in false (0). 
+  - Masks should be single-channel binary images where the inside cells should be is marked as true (1 or 255) and the background in false (0). 
+  - The spatial dimensions (height × width) of the mask must match those of the image file.
+  - **IMPORTANT:** the largest connected component in the mask will be considered as the cell for kymograph generation at each frame.
   - See the example mask image [here](https://github.com/tatsatb/membrane-kymograph-generator/raw/refs/heads/main/example_data_config/RAW_IMAGE_mask.tif).
   - Masks can be created using popular image analysis tools like [ImageJ/Fiji](https://imagej.net/software/fiji/), [ilastik](https://www.ilastik.org/), [CellProfiler](https://cellprofiler.org/), [CellPose](https://www.cellpose.org/) or custom segmentation algorithms. <br/><br/>   
     >If you are using the ImageJ/Fiji, you can use the intensity and size-based thresholding or even machine learning-based segmentation plugins (such as [Trainable Weka Segmentation](https://imagej.net/plugins/tws/)) to create a simple binary masks from your images. For simple thresholding, you can use the following simple steps:
