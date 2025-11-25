@@ -33,8 +33,8 @@ pip install membrane-kymograph
 ### From Source
 
 ```bash
-git clone https://github.com/tatsatb/kymo-rewrite.git
-cd kymo-rewrite
+git clone https://github.com/tatsatb/membrane-kymograph-generator.git
+cd membrane-kymograph-generator
 pip install -e .[dev] # for zsh, use pip install -e ".[dev]"
 ```
 
