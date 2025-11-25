@@ -1,4 +1,4 @@
-# GUI Overview
+# GUI Functionalities
 
 This page provides a complete guide to the _Membrane Kymograph Generator_ interface.
 
@@ -32,7 +32,7 @@ Simple layout of the main window can be represented as:
 │  └─ Output: ☑PNG ☑SVG ☐PDF                          │
 ├─────────────────────────────────────────────────────┤
 │  [Generate] [Stop] [Save Config] [Load Config]      │
-│  [Adjust Existing] [Correlation Analysis]           │
+│  [Adjust Existing Kymographs] [Correlation Analysis]│
 ├─────────────────────────────────────────────────────┤
 │  Progress                                           │
 │  ├─ Processing frame 45/100...                      │
@@ -296,7 +296,7 @@ Please see [Configuration Files](Config-File) for details.
 
 ---
 
-### Adjust Existing Kymograph
+## Adjust Existing Kymograph
 
 **Action**: Opens dialog to modify visualization of existing kymographs
 
@@ -318,7 +318,9 @@ See the screenshot below that would appear after clicking the "Adjust Existing K
 
 ![Adjust Kymograph Dialog](/images/adjust-gui.png)
 
-### Correlation Analysis
+---
+
+## Correlation Analysis
 
 **Action**: Opens dialog for channel correlation analysis
 
