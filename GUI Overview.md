@@ -436,6 +436,9 @@ Run correlation → Export results
 
 ## Next Steps
 - **Want to learn more?** → Check out the [Input and Output Files](Input-and-Output-Files) page to understand supported formats and file handling.
+
 - **Need help with configuration files?** → See the [Configuration Files](Config-File) page for saving/loading settings.
+
 - **Looking to automate with custom Python scripts?** → Explore the [Python API](https://github.com/tatsatb/membrane-kymograph-generator/wiki/Advanced-Usage:-Python-API) for scripting and batch processing.
+
 - **Questions? Something else?** → Please feel free to [open an issue](https://github.com/tatsatb/membrane-kymograph-generator/issues) or join the [Discussion Forum](https://github.com/tatsatb/membrane-kymograph-generator/discussions).

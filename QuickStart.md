@@ -337,6 +337,10 @@ Results are saved in `Kymo_Processed_Data/Correlation_Analysis` subdirectory.
 
 ## Need More Help?
 
-**Questions?** → Please feel free to [open an issue](https://github.com/tatsatb/membrane-kymograph-generator/issues) or join the [Discussion Forum](https://github.com/tatsatb/membrane-kymograph-generator/discussions)
+**Issues with installation?** → See the [Installation Guide](Installation) for step-by-step instructions.
+
+**Documentation** → See the [User Guides](GUI-Overview), [Input and Output Files](Input-and-Output-Files), [Configuration Files](Config-File), and [Advanced Usage: Python API](https://github.com/tatsatb/membrane-kymograph-generator/wiki/Advanced-Usage:-Python-API) for more details on features and options.
+
+**Other questions?** → Please feel free to [open an issue](https://github.com/tatsatb/membrane-kymograph-generator/issues) or join the [Discussion Forum](https://github.com/tatsatb/membrane-kymograph-generator/discussions)
 
 

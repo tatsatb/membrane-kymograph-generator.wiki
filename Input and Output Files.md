@@ -139,3 +139,12 @@ As mentioned in the [QuickStart](QuickStart) guide, the Membrane Kymograph Gener
 - **Original Files**: The original image and mask files are also copied to the output directory for reference.
   - `RAW_IMAGE.tif`: Original multi-channel time-lapse image file.
   - `IMAGE_mask.tif`: Original binary mask file.
+
+
+
+---
+
+**Want to learn more about the GUI or Python API?** →  See the [GUI Functionalities](GUI-Overview) or [Advanced Usage: Python API](https://github.com/tatsatb/membrane-kymograph-generator/wiki/Advanced-Usage:-Python-API) for detailed guides.
+
+
+**Questions? Something else?** → Please feel free to [open an issue](https://github.com/tatsatb/membrane-kymograph-generator/issues) or join the [Discussion Forum](https://github.com/tatsatb/membrane-kymograph-generator/discussions).
