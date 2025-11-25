@@ -49,25 +49,21 @@ Simple layout of the main window can be represented as:
 - At the beginning, the GUI window will look like this:
 
 
-![GUI Main Window](/images/main-gui-init.png)
-
 ![GUI Main Window](images/main-gui-init.png)
 
-![GUI Main Window](./images/main-gui-init.png)
+
 
 - During the processing, the preview area will update to show the current frame being processed, and the progress section will display real-time updates. The window title will also show the current frame number being processed. The screenshot below shows the GUI during processing:
 
-![GUI During Processing](/images/main-gui-processing.png)
+![GUI During Processing](images/main-gui-processing.png)
 
 - After the processing is complete, the preview area will display the final kymographs for all channels, and the progress section will indicate that the generation is complete. The screenshot below shows the GUI after processing with final kymographs displayed:
 
-![GUI After Processing](/images/main-gui-final.png)
-
+![GUI After Processing](images/main-gui-final.png)
 
 - The preview area will then allow you to navigate through the frames using the slider at the bottom. You can also view all these files in your file manager in the output directory (same as image directory). The screenshot below shows the GUI after processing with the frame slider enabled:
 
-![GUI After Processing with Slider at previous frame](/images/main-gui-rewind.png)
-
+![GUI After Processing with Slider at previous frame](images/main-gui-rewind.png)
 ---
 
 ## Input Parameters
@@ -319,7 +315,7 @@ Please see [Configuration Files](Config-File) for details.
 
 See the screenshot below that would appear after clicking the "Adjust Existing Kymograph" button. Here both the lower and upper color limits have been adjusted and a different colormap has been selected for better visualization of the kymograph.
 
-![Adjust Kymograph Dialog](/images/adjust-gui.png)
+![Adjust Kymograph Dialog](images/adjust-gui.png)
 
 ---
 
@@ -343,7 +339,7 @@ See the screenshot below that would appear after clicking the "Adjust Existing K
 
 See the screenshot below that would appear after clicking the "Correlation Analysis" button. Here two kymograph `.npy` files have been loaded for correlation analysis.
 
-![Correlation Analysis Dialog](/images/correlation-gui.png)
+![Correlation Analysis Dialog](images/correlation-gui.png)
 
 
 Note that the "Status" window is showing all relevant information and output file locations after the correlation analysis is complete.
