@@ -44,26 +44,32 @@ Simple layout of the main window can be represented as:
 └─────────────────────────────────────────────────────┘
 ```
 
----
 
 - At the beginning, the GUI window will look like this:
 
 
 ![GUI Main Window](images/main-gui-init.png)
 
-
+<br/><br/>
 
 - During the processing, the preview area will update to show the current frame being processed, and the progress section will display real-time updates. The window title will also show the current frame number being processed. The screenshot below shows the GUI during processing:
 
 ![GUI During Processing](images/main-gui-processing.png)
 
+<br/><br/>
+
 - After the processing is complete, the preview area will display the final kymographs for all channels, and the progress section will indicate that the generation is complete. The screenshot below shows the GUI after processing with final kymographs displayed:
 
 ![GUI After Processing](images/main-gui-final.png)
 
+<br/><br/>
+
 - The preview area will then allow you to navigate through the frames using the slider at the bottom. You can also view all these files in your file manager in the output directory (same as image directory). The screenshot below shows the GUI after processing with the frame slider enabled:
 
 ![GUI After Processing with Slider at previous frame](images/main-gui-rewind.png)
+
+<br/><br/>
+
 ---
 
 ## Input Parameters
