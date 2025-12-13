@@ -9,7 +9,7 @@ Generate your first membrane kymograph in 5 minutes!
 - Briefly, go to the [release page](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) and download the appropriate installer or executable for your specific OS and architecture (x86_64 or ARM64):
 
   - **Windows**: Download and run the installer `.exe` file (If prompted by SmartScreen, click "More info" → "Run anyway").
-  - **macOS**: Download and open the `.dmg` file, drag to Applications folder (If you see "unidentified developer" warning, right-click the app and select "Open" to bypass).
+  - **macOS**: Download and open the `.dmg` file, drag to Applications folder (If you see "unidentified developer" or similar security warnings, please run sudo `xattr -cr /Applications/Membrane\ Kymograph.app/` in Terminal, provide your password, and relaunch the app).
   - **Linux**: Download the `.AppImage`, make it executable, (Right-click the AppImage → Properties → Permissions → Check "Allow executing file as program"), and run it. Or use the `install.sh` script from the tarball for system-wide installation.
 
 ## Prepare Your Data

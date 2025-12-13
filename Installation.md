@@ -1,6 +1,6 @@
 # Installation Guide
 
-This guide covers installation of _Membrane Kymograph Generator_ on all supported platforms: Windows, macOS, and Linux.
+This guide covers installation of _Membrane Kymograph Generator_ on all supported platforms: Windows, Linux, and macOS.
 
 Note that there are two main installation methods: standalone executables (recommended for most users) and Python package installation (for developers and advanced users). 
 
@@ -19,7 +19,7 @@ Note that there are two main installation methods: standalone executables (recom
     - [Troubleshooting Windows Installation](#troubleshooting-windows-installation)
 - [macOS Installation](#macos-installation)
     - [Method 1: DMG Installer (Recommended)](#method-1-dmg-installer-recommended)
-    - [Method 2: Tarball](#method-2-tarball)
+    - [Method 2: Using Homebrew](#method-2-using-homebrew)
     - [Troubleshooting macOS Installation](#troubleshooting-macos-installation)
 - [Linux Installation](#linux-installation)
     - [Method 1: AppImage (Recommended)](#method-1-appimage-recommended)
@@ -133,21 +133,60 @@ See Troubleshooting section above for common issues.
    - Open Applications folder
    - **Right-click** → "Open" (first time only, to bypass Gatekeeper)
    - Click "Open" in the security dialog
+   - **📢🎙️ IMPORTANT:** If this does not work and macOS still blocks the app or asks for deletion, close the promot, and please open terminal (by searching "Terminal" in Spotlight) and run:
+     ```bash
+     sudo xattr -cr /Applications/Membrane\ Kymograph.app/
+     ```
+   - Now launch it again via searching "Membrane Kymograph" in Spotlight or via Applications folder.
+   - Note that, for the first launch, it may take a bit longer than usual (0.5-1 minute, depending on your system).
 
 
-### Method 2: Tarball
+### Method 2: Using Homebrew
 
-1. **Download** `membrane-kymograph-vX.X.X-macos-x64.tar.gz` (or arm64)
-2. **Extract**: `tar -xzf membrane-kymograph-*.tar.gz` or use Archive Utility
-3. **Navigate** to extracted folder
-4. **Run**: `./membrane-kymograph/membrane-kymograph`
+While we recommend using the DMG installer, you can also install via [Homebrew](https://brew.sh/) and [pipx](https://pipx.pypa.io/) if you prefer managing packages that way. Note that, homebrew installations is not recommended and it may not integrate as seamlessly as the DMG installer and have some scaling issues on some macOS versions.
 
+1. **Install Homebrew** (if not already installed)
+   - Follow instructions at https://brew.sh/
+2. **Install a supported Python version**
+   ```bash 
+   brew install python@3.12
+   ```
+3. **Install pipx** (if not already installed) using Homebrew:
+   ```bash
+   brew install pipx
+   pipx ensurepath
+   sudo pipx ensurepath # Run this too to ensure system-wide path is set 
+   ```
+4. **Install Membrane Kymograph Generator via pipx**
+   ```bash
+   pipx install --python python3.12 membrane-kymograph
+   ```
+5. **Launch the application**
+   ```bash
+   membrane-kymograph
+   ```      
 
 #### Troubleshooting macOS Installation:
 
-- **Note:** macOS may show "unidentified developer" warning on first launch. This is normal for unsigned apps. Our app is open-source and safe. Use right-click → Open to bypass.
+- **Note:** macOS may show "unidentified developer" or similar warnings on first launch. This is normal for unsigned apps. Our app is open-source and safe. Just follow the steps above to bypass Gatekeeper.
 
-- Alternatively, you click "Open Anyway" in _Apple Icon → System Settings → Security & Privacy_ to allow it.
+- It may ask for you permission to access "Downloads" or other folders. Please allow it, as the app needs file system access to open/save files.
+
+- If the `xattr` command (provided above) does not work, you can try temporarily disabling Gatekeeper (make sure to re-enable it later for security):
+
+    ```bash
+    sudo spctl --master-disable
+    ```
+
+    After running the above command, go to try launching the app again. 
+
+- If you want to uninstall, just delete the `Membrane Kymograph.app` from Applications folder. 
+
+   If you installed via Homebrew/pipx, you can uninstall via:
+
+    ```bash
+    pipx uninstall membrane-kymograph
+    ```
 
 ---
 
