@@ -3,7 +3,7 @@
 
 ## Get Started
 
-* [Homepage](Homepage)
+* [Home](Homepage)
 * [QuickStart](QuickStart)
 * [Installation](Installation)
 
