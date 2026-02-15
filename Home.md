@@ -21,7 +21,7 @@ This page provides an overview of the documentation structure and quick links to
 
 ## Advanced Topics
 
-- [Advanced Usage: Python API](https://github.com/tatsatb/membrane-kymograph-generator/wiki/Advanced-Usage:-Python-API) - Perform batch processing for large datasets and integrate kymograph generation into your own Python scripts. Programmatic access to all features and provides examples for cutsom downstream analysis pipelines.
+- [Advanced Usage: Python API](https://github.com/tatsatb/membrane-kymograph-generator/wiki/Advanced-Usage:-Python-API) - Perform batch processing for large datasets, integrate kymograph generation into your own Python scripts, and create custom downstream analysis pipelines (examples provided).
 
 
 ## Example Workflow
