@@ -1,5 +1,7 @@
 # Membrane Kymograph Generator Documentation
 
+[![DOI](https://img.shields.io/badge/DOI-10.64898%2F2026.02.11.705379-ae363b?style=for-the-badge)](https://doi.org/10.64898/2026.02.11.705379) 
+
 Welcome to the Membrane Kymograph Generator documentation! This free and open-source cross-platform tool helps you create and analyze membrane kymographs from live-cell time-lapse microscopy images.
 
 This page provides an overview of the documentation structure and quick links to key resources.
