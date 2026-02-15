@@ -60,9 +60,28 @@ This page provides an overview of the documentation structure and quick links to
 
 ## Citation
 
-If you use this software in your research, please cite:
 
-> Membrane Kymograph Generator: A cross-platform GUI software for automated generation and analysis of kymographs along dynamic cell boundaries. [Preprint coming soon]
+If you use this software in your research, please cite the following preprint:
+
+> Tatsat Banerjee, Bedri Abubaker-Sharif, Peter N Devreotes, Pablo A Iglesias. “Membrane Kymograph Generator: A cross-platform GUI software for automated generation and analysis of kymographs along dynamic cell boundaries”, bioRxiv, 2026, 2026.02.11.705379. DOI: [10.64898/2026.02.11.705379](https://doi.org/10.64898/2026.02.11.705379).
+
+You can use the following BibTeX entry: 
+
+```bibtex
+@article {Banerjee2026membrane,
+	author = {Banerjee, Tatsat and Abubaker-Sharif, Bedri and Devreotes, Peter N and Iglesias, Pablo A},
+	title = {Membrane Kymograph Generator: A cross-platform GUI software for automated generation and analysis of kymographs along dynamic cell boundaries},
+	elocation-id = {2026.02.11.705379},
+	year = {2026},
+	doi = {10.64898/2026.02.11.705379},
+	publisher = {Cold Spring Harbor Laboratory},
+	URL = {https://www.biorxiv.org/content/early/2026/02/13/2026.02.11.705379},
+	eprint = {https://www.biorxiv.org/content/early/2026/02/13/2026.02.11.705379.full.pdf},
+	journal = {bioRxiv}
+}
+
+```
+
 
 --- 
 
