@@ -339,7 +339,7 @@ update-desktop-database /usr/share/applications
 - While not technically necessary, it is **strongly recommended** to use a virtual environment to manage dependencies. 
 
 > [!CAUTION]
-> Please create and activate a virtual environment before installation, using your favorite environment managers (e.g., `venv`, `conda`, `pyenv`, `mise`, etc.). Otherwise, you will probably run into dependency conflicts with other Python packages installed globally on your system. In the next sections, we assume you are inside an activated virtual environment. 
+> Please create and activate a virtual environment before installation, using your favorite environment managers (e.g., `venv`, `conda`, `pyenv`, `mise`, etc.). Otherwise, you will probably run into dependency conflicts with other Python packages installed globally on your system. In the next commands, we assume you are inside an activated virtual environment. 
 
 
 ### Installation
