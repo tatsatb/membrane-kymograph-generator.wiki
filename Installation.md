@@ -148,9 +148,10 @@ While we recommend using the DMG installer, you can also install via [Homebrew](
 
 1. **Install Homebrew** (if not already installed)
    - Follow instructions at https://brew.sh/
-2. **Install a supported Python version**
+2. **Install a supported Python version (and associated Tkinter library)**
    ```bash 
    brew install python@3.12
+   brew install python-tk@3.12
    ```
 3. **Install pipx** (if not already installed) using Homebrew:
    ```bash
