@@ -95,6 +95,7 @@ mask_path = /home/user/experiments/2025/mask.tif
 ```
 
 **Platform-specific**:
+
 ```ini
 # Windows
 image_path = C:\Users\Name\Documents\image.tif

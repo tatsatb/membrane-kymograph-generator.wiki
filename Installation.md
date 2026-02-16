@@ -4,7 +4,8 @@ This guide covers installation of _Membrane Kymograph Generator_ on all supporte
 
 Note that there are two main installation methods: standalone executables (recommended for most users) and Python package installation (for developers and advanced users). 
 
->**IMPORTANT**: If you are using standalone executables, please make sure to download the correct version for your operating system and architecture. The x86_64 (Intel/AMD) users should grab the x86_64 version (filenames with `x64`) and ARM64 (Apple Silicon, Raspberry Pi) users should grab the ARM64 version (filenames with `arm64` or `aarch64`) from the [release page](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest).
+> [!NOTE]
+> **IMPORTANT**: If you are using standalone executables, please make sure to download the correct version for your operating system and architecture. The x86_64 (Intel/AMD) users should grab the x86_64 version (filenames with `x64`) and ARM64 (Apple Silicon, Raspberry Pi) users should grab the ARM64 version (filenames with `arm64` or `aarch64`) from the [release page](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest).
 
 ---
 
@@ -74,7 +75,7 @@ You can either install from PyPI or install from the source by cloning the GitHu
 
 1. **Download the installer**
    - Go to [Releases](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) page. 
-   - Download `membrane-kymograph-vX.X.X-windows-x64-installer.exe`.
+   - Download `membrane-kymograph-v0.0.4-windows-x64-installer.exe`.
 
 2. **Run the installer**
    - Double-click the `.exe` file
@@ -93,7 +94,7 @@ You can either install from PyPI or install from the source by cloning the GitHu
 
 ### Method 2: Portable ZIP
 
-1. **Download** `membrane-kymograph-vX.X.X-windows-x64.zip`
+1. **Download** `membrane-kymograph-v0.0.4-windows-x64.zip`
 2. **Extract** to any folder (using built-in Windows extractor or 7-Zip or WinRAR etc.)
 3. Open the folder containing the extracted files and **Run** `membrane-kymograph\membrane-kymograph.exe` 
 
@@ -115,8 +116,8 @@ See Troubleshooting section above for common issues.
 
 1. **Download the DMG**
    - Go to [Releases](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) page. 
-   - **Intel Macs**: `membrane-kymograph-vX.X.X-macos-x64.dmg`
-   - **Apple Silicon**: `membrane-kymograph-vX.X.X-macos-arm64.dmg`
+   - **Intel Macs**: `membrane-kymograph-v0.0.4-macos-x64.dmg`
+   - **Apple Silicon**: `membrane-kymograph-v0.0.4-macos-arm64.dmg`
 
    **If you are not sure, check your Mac type by running this command in Terminal application:**
    ```bash
@@ -138,7 +139,7 @@ See Troubleshooting section above for common issues.
      sudo xattr -cr /Applications/Membrane\ Kymograph.app/
      ```
    - Now launch it again via searching "Membrane Kymograph" in Spotlight or via Applications folder.
-   - Note that, for the first launch, it may take a bit longer than usual (0.5-1 minute, depending on your system).
+   - Note that, for the first launch, it may take a bit longer than usual (1-2 minute, depending on your system).
 
 
 ### Method 2: Using Homebrew
@@ -201,8 +202,8 @@ Although this method does not integrate with the system menus out-of-the-box, yo
 
 1. **Download the AppImage**
    - Go to [Releases](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) page. 
-   - **x86_64**: `membrane-kymograph-vX.X.X-linux-x86_64.AppImage` (most users should choose this)
-   - **ARM64**: `membrane-kymograph-vX.X.X-linux-aarch64.AppImage`
+   - **x86_64**: `membrane-kymograph-v0.0.4-linux-x86_64.AppImage` (most users should choose this)
+   - **ARM64**: `membrane-kymograph-v0.0.4-linux-aarch64.AppImage`
 
    **If you are not sure, check your Linux architecture by running this command in Terminal application:**
    ```bash
@@ -242,11 +243,11 @@ Although this method does not integrate with the system menus out-of-the-box, yo
 1. **Download and extract the tarball**
    ```bash
    # Instead of wget, you can also download via browser from the Releases page. Make sure to use the right filename in the command below.
-   wget https://github.com/tatsatb/membrane-kymograph-generator/releases/download/vX.X.X/membrane-kymograph-vX.X.X-linux-x64.tar.gz
+   wget https://github.com/tatsatb/membrane-kymograph-generator/releases/download/v0.0.4/membrane-kymograph-v0.0.4-linux-x64.tar.gz
 
    # You can also use Archive Manager or similar tool to extract from the GUI desktop environment. 
-   tar -xzf membrane-kymograph-vX.X.X-linux-x64.tar.gz
-   cd membrane-kymograph-vX.X.X-linux-x64
+   tar -xzf membrane-kymograph-v0.0.4-linux-x64.tar.gz
+   cd membrane-kymograph-v0.0.4-linux-x64
    ```
 
 2. **Install system-wide**
@@ -273,15 +274,15 @@ sudo ./uninstall.sh
 ### Method 3: Run from Tarball (No Installation)
 
 You can also download the tarball from the [Releases](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) page (
-filename should be `membrane-kymograph-vX.X.XX-linux-x64.tar.gz` or `membrane-kymograph-vX.X.XX-linux-arm64.tar.gz`). 
+filename should be `membrane-kymograph-v0.0.4X-linux-x64.tar.gz` or `membrane-kymograph-v0.0.4X-linux-arm64.tar.gz`). 
 
 Next, just extract and run. You can extract it with _Archive Manager/File Roller_ or similar tool and run it from any folder without installation.
 
 If you use terminal, make sure to use the right filename in the command below.
 
 ```bash
-tar -xzf membrane-kymograph-vX.X.X-linux-x64.tar.gz
-cd membrane-kymograph-vX.X.X-linux-x64
+tar -xzf membrane-kymograph-v0.0.4-linux-x64.tar.gz
+cd membrane-kymograph-v0.0.4-linux-x64
 ./membrane-kymograph/membrane-kymograph
 ```
 
@@ -292,7 +293,8 @@ cd membrane-kymograph-vX.X.X-linux-x64
    - Check terminal for error messages when running from terminal
    - FUSE 2 issue:
    
-        > IMPORTANT: Although AppImage is considered as one of the universal Linux packaging formats, some newer distributions stopped shipping FUSE version 2 out-of-the-box which is required for running AppImages. Since many major softwares continue to use AppImage as their preferred mode of distribtuion (e.g., Krita, Kdenlive, Inkscape, digiKam, Obsidian, etc.), most distributions still provide FUSE 2 as an optional package. If you have never used AppImage before in your system and having issues running our software, you may need to install FUSE (something like `libfuse2` package). 
+        > [!IMPORTANT]
+        > Although AppImage is widely considered as one of the universal Linux packaging formats, some newer distributions stopped shipping FUSE version 2 out-of-the-box which is required for running AppImages. Since many major softwares continue to use AppImage as their primary mode of distribution (e.g., Krita, Kdenlive, Inkscape, digiKam, Obsidian, etc.), most distributions still provide FUSE 2 as an optional package. If you have never used AppImage before in your system and having issues running our software, you may need to install FUSE (something like `libfuse2` package), using the instructions below.
    
    For Ubuntu/Debian/Linux Mint/Pop!_OS/etc.:
    
@@ -334,7 +336,11 @@ update-desktop-database /usr/share/applications
 
 - Python 3.10, 3.11, 3.12, or 3.13
 - pip package manager
-- While not technically necessary, it is **strongly recommended** to use a virtual environment to manage dependencies. Please create and activate a virtual environment before installation, using your favorite environment managers (e.g., `venv`, `conda`, `pyenv`, `mise`, etc.). Otherwise, you may run into dependency conflicts with other Python packages installed globally on your system. In the next sections, we assume you are inside an activated virtual environment. 
+- While not technically necessary, it is **strongly recommended** to use a virtual environment to manage dependencies. 
+
+> [!CAUTION]
+> Please create and activate a virtual environment before installation, using your favorite environment managers (e.g., `venv`, `conda`, `pyenv`, `mise`, etc.). Otherwise, you will probably run into dependency conflicts with other Python packages installed globally on your system. In the next sections, we assume you are inside an activated virtual environment. 
+
 
 ### Installation
 
@@ -344,7 +350,8 @@ update-desktop-database /usr/share/applications
     pip install membrane-kymograph
     ```
 
-2. **Install from Source (latest development version from GitHub)**
+
+2. **Alternatively, one can also build the software from the latest source code on GitHub:**
 
     ```bash
     git clone https://github.com/tatsatb/membrane-kymograph-generator

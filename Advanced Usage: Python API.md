@@ -70,6 +70,7 @@ processor.process(
 
 ### Output Location
 
+> [!TIP]
 > **Important**: The `process()` method creates output directories (`Kymo_Processed_Data/` and `Kymo_Temporary_Images/`) in the **same directory** as the input image file. There is no `output_dir` or similar parameters. Please arrange your file structure accordingly.
 
 **Example**:
@@ -83,7 +84,8 @@ processor.process('data/cell_001.tif', 'data/cell_001_mask.tif')
 
 ## Batch Processing
 
-**IMPORTANT: Put your image and mask files in a directory (e.g., `./data/`), ensuring masks follow the naming convention: `{image}_mask.tif`.**
+> [!NOTE]
+> **IMPORTANT: Put your image and mask files in a directory (e.g., `./data/`), ensuring masks follow the naming convention: `{image}_mask.tif`.**
 
 
 
