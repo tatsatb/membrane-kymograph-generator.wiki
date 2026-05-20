@@ -294,8 +294,9 @@ cd membrane-kymograph-v0.0.4-linux-x64
    - Check terminal for error messages when running from terminal
    - FUSE 2 issue:
    
-        > [!IMPORTANT]
-        > Although AppImage is widely considered as one of the universal Linux packaging formats, some newer distributions stopped shipping FUSE version 2 out-of-the-box which is required for running AppImages. Since many major softwares continue to use AppImage as their primary mode of distribution (e.g., Krita, Kdenlive, Inkscape, digiKam, Obsidian, etc.), most distributions still provide FUSE 2 as an optional package. If you have never used AppImage before in your system and having issues running our software, you may need to install FUSE (something like `libfuse2` package), using the instructions below.
+        > **IMPORTANT:**
+        >  AppImage is widely considered as one of the universal Linux packaging formats as many major softwares continue to use AppImage as their primary mode of distribution (e.g., Krita, Kdenlive, Inkscape, digiKam, Obsidian, etc.). AppImage is supported by all major distributions as they usually ship either FUSE version 2 or FUSE version 3 out-of-the-box and our software is designed to work with either versions.
+        > However, if you have never used AppImage before in your system and having issues running our software in your somewhat old or non-standard Linux distro, you may need to install FUSE (something like `libfuse2` package) manually for your distro, using the instructions below.
    
    For Ubuntu/Debian/Linux Mint/Pop!_OS/etc.:
    
@@ -304,7 +305,7 @@ cd membrane-kymograph-v0.0.4-linux-x64
     sudo apt-get install libfuse2 # Use libfuse2t64 instead of libfuse2 on Debian>= 13 and Ubuntu >= 24.04
     ```
 
-   For Fedora:
+   For Fedora/RHEL/etc.:
    
     ```bash
     sudo dnf install fuse fuse-libs
