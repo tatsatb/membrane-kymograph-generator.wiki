@@ -33,6 +33,23 @@ The Membrane Kymograph Generator supports the following input file formats:
     >6. Apply morphological operations (Process > Binary > Options) like "Fill Holes", "Erode", "Dilate", etc. to refine the mask. For finer control over the mask, you can manually edit the mask by deleting or adding areas (or use plugins).
     >7. Save the mask as a TIFF file (File > Save As > Tiff...).
 
+#### Mask quality and its effect on the kymograph
+
+The cell boundary used for perpendicular intensity sampling is derived directly from the largest connected component of the binary mask. As a result, any systematic offset or missing feature in the mask propagates into the resulting kymograph. The most common ways this manifests are:
+
+- **Small mask offsets are tolerated.** The perpendicular sampling window extends ±`l_perp` pixels (default: ±8 px, set via the *Membrane Width* parameter in the GUI or `l_perp` in the Python API) and uses the mean of the top-5 intensities along that line. This means a few pixels of mismatch between the mask and the true membrane edge is usually invisible in the kymograph.
+- **Over-smoothed or under-segmented masks can miss fine/high-curvature features.** Heavily Gaussian-smoothed thresholds or models trained on rounded cells often round out filopodia tips and sharp membrane invaginations. Those locations simply have no boundary points and therefore no signal in the resulting kymograph and they would appear as gaps or attenuated regions in fast-moving rows.
+- **Masks dilated by several pixels outward or eroded by several pixels inward from the true cell edge** still capture the bright membrane band within the ±`l_perp` sampling window, but may increasingly include cytoplasmic and background pixels in the top-5 average. This reduces membrane-specific signal-to-noise and dampens dynamic contrast in the kymograph (events may look weaker than they really are).
+
+
+##### How to check and refine mask quality
+
+Before drawing conclusions from a kymograph, we strongly recommend inspecting the per-frame boundary overlays the software writes to `Kymo_Temporary_Images/frame_*.png` (blue contour + yellow perpendicular sampling lines drawn on top of the fluorescence image). Scroll through them with the GUI's frame slider, or open them in your favorite image viewer. If you see the boundary clearly missing the true membrane in particular frames, you have several options to refine the mask:
+
+- **Morphological operations** in Fiji/ImageJ (`Process > Binary > Dilate / Erode / Open / Close / Fill Holes`) or scikit-image (`skimage.morphology.binary_dilation`, etc.) — useful for small systematic offsets or gaps.
+- **Retraining or re-tuning the upstream segmentation tool** (CellPose, ilastik, Trainable Weka, CellProfiler) with additional training data or adjusted thresholds — needed when fine features are consistently missed across many frames.
+- **Increasing `l_perp`** if the membrane consistently lies just outside the default sampling window — keep in mind this may also incorporate more cortical and cytoplasmic signal and may reduce membrane-specific contrast.
+- **Cropping or excluding problematic frames** if only a few frames are affected (e.g., when the cell briefly touches the field of view boundary).
  
 
 ### Configuration Files:
@@ -140,7 +157,8 @@ As mentioned in the [QuickStart](QuickStart) guide, the Membrane Kymograph Gener
   - `RAW_IMAGE.tif`: Original multi-channel time-lapse image file.
   - `IMAGE_mask.tif`: Original binary mask file.
 
-
+> [!NOTE]
+> **Variability in cell perimeter across frames is normal**, not an error. The kymograph matrix has a fixed spatial-axis length, set by the longest frame's boundary length. Frames with shorter perimeters are center-padded with zeros along the spatial axis, producing the **dark bands** sometimes visible at the top and bottom of the kymograph. These are direct geometric consequences of the cell's shape, not analysis issues.
 
 ---
 

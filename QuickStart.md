@@ -310,11 +310,31 @@ Results are saved in `Kymo_Processed_Data/Correlation_Analysis` subdirectory.
 - Adjust membrane width if:
   - Membrane is very thin or resolution is low → decrease to 5-6
   - Membrane is thick or resolution is high → increase to 10-12
+  - Please see the [Input and Output Files](Input-and-Output-Files) guide for more details on how mask quality and membrane width affect the kymograph.
+
+
+### Inter-frame Interval
+
+The software does _not_ impose any hard restriction on the inter-frame interval. The rotational alignment algorithm performs an exhaustive search over all possible cyclic shifts between consecutive boundaries, so a result is always produced for any pair of valid (non-empty) masks. However, the **interpretability** of the alignment — i.e., whether the same physical patch of membrane stays at the same kymograph row across time — depends on how similar consecutive boundaries are. As a general principle, choose an acquisition interval commensurate with the membrane process you intend to study.
+
+**Practical guidance from our validation experiments:**
+
+- ✅ **Fast amoeboid cells** with fast membrane dynamics (e.g., *Dictyostelium*, HL-60 neutrophils, etc. — typically migrating at ~5–20 µm/min): **5–30 sec/frame** has worked reliably.
+- ✅ **Slower or less deformable cells** (e.g., epithelial sheets, stably-adherent fibroblasts): longer intervals (up to ~1-2 min/frame, sometimes more) are typically acceptable.
+- ⚠ **Very long intervals relative to a cell's membrane dynamics** (e.g., >1 min/frame for fast amoeboid cells, or anything substantially longer than the timescale of the membrane events you care about): may produce occasional vertical discontinuities in the kymograph. This happens because two membrane patches can produce nearly identical alignment costs, and the chosen correspondence can swap between them. The processing itself does not fail — it just yields apparent "jumps" or row shifts in the pattern.
+
+**How to verify alignment quality:**
+
+- After processing, use the **frame slider** below the Preview panel (or open `Kymo_Temporary_Images/frame_*.png` images directly with your preferred image viewer) to step through frames and inspect the boundary overlay — blue contour with yellow perpendicular sampling lines. The rotational starting position should remain consistent from frame to frame.
+- If you observe sudden vertical pattern shifts in the final kymograph, this is the alignment algorithm picking between two near-tied minima — typically a sign that the inter-frame interval is too long for your cell type. Consider shortening the interval in future acquisitions, or analyze only sub-windows of the time series where boundaries change gradually.
+- As a rough rule of thumb that has worked well in our hands: pick an interval such that the cell's centroid moves less than roughly 70% of a cell diameter between consecutive frames.
 
 
 ### Processing
 - Close other applications for faster processing
 - Large images (>500 frames) may take several minutes
+
+
 
 ---
 
