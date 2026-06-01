@@ -75,7 +75,7 @@ You can either install from PyPI or install from the source by cloning the GitHu
 
 1. **Download the installer**
    - Go to [Releases](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) page. 
-   - Download `membrane-kymograph-v0.0.4-windows-x64-installer.exe`.
+   - Download `membrane-kymograph-v0.0.7-windows-x64-installer.exe`.
 
 2. **Run the installer**
    - Double-click the `.exe` file
@@ -94,7 +94,7 @@ You can either install from PyPI or install from the source by cloning the GitHu
 
 ### Method 2: Portable ZIP
 
-1. **Download** `membrane-kymograph-v0.0.4-windows-x64.zip`
+1. **Download** `membrane-kymograph-v0.0.7-windows-x64.zip`
 2. **Extract** to any folder (using built-in Windows extractor or 7-Zip or WinRAR etc.)
 3. Open the folder containing the extracted files and **Run** `membrane-kymograph\membrane-kymograph.exe` 
 
@@ -116,8 +116,8 @@ See Troubleshooting section above for common issues.
 
 1. **Download the DMG**
    - Go to [Releases](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) page. 
-   - **Intel Macs**: `membrane-kymograph-v0.0.4-macos-x64.dmg`
-   - **Apple Silicon**: `membrane-kymograph-v0.0.4-macos-arm64.dmg`
+   - **Intel Macs**: `membrane-kymograph-v0.0.7-macos-x64.dmg`
+   - **Apple Silicon**: `membrane-kymograph-v0.0.7-macos-arm64.dmg`
 
    **If you are not sure, check your Mac type by running this command in Terminal application:**
    ```bash
@@ -203,8 +203,8 @@ Although this method does not integrate with the system menus out-of-the-box, yo
 
 1. **Download the AppImage**
    - Go to [Releases](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) page. 
-   - **x86_64**: `membrane-kymograph-v0.0.4-linux-x86_64.AppImage` (most users should choose this)
-   - **ARM64**: `membrane-kymograph-v0.0.4-linux-aarch64.AppImage`
+   - **x86_64**: `membrane-kymograph-v0.0.7-linux-x86_64.AppImage` (most users should choose this)
+   - **ARM64**: `membrane-kymograph-v0.0.7-linux-aarch64.AppImage`
 
    **If you are not sure, check your Linux architecture by running this command in Terminal application:**
    ```bash
@@ -244,11 +244,11 @@ Although this method does not integrate with the system menus out-of-the-box, yo
 1. **Download and extract the tarball**
    ```bash
    # Instead of wget, you can also download via browser from the Releases page. Make sure to use the right filename in the command below.
-   wget https://github.com/tatsatb/membrane-kymograph-generator/releases/download/v0.0.4/membrane-kymograph-v0.0.4-linux-x64.tar.gz
+   wget https://github.com/tatsatb/membrane-kymograph-generator/releases/download/v0.0.7/membrane-kymograph-v0.0.7-linux-x64.tar.gz
 
    # You can also use Archive Manager or similar tool to extract from the GUI desktop environment. 
-   tar -xzf membrane-kymograph-v0.0.4-linux-x64.tar.gz
-   cd membrane-kymograph-v0.0.4-linux-x64
+   tar -xzf membrane-kymograph-v0.0.7-linux-x64.tar.gz
+   cd membrane-kymograph-v0.0.7-linux-x64
    ```
 
 2. **Install system-wide**
@@ -275,15 +275,15 @@ sudo ./uninstall.sh
 ### Method 3: Run from Tarball (No Installation)
 
 You can also download the tarball from the [Releases](https://github.com/tatsatb/membrane-kymograph-generator/releases/latest) page (
-filename should be `membrane-kymograph-v0.0.4X-linux-x64.tar.gz` or `membrane-kymograph-v0.0.4X-linux-arm64.tar.gz`). 
+filename should be `membrane-kymograph-v0.0.7X-linux-x64.tar.gz` or `membrane-kymograph-v0.0.7X-linux-arm64.tar.gz`). 
 
 Next, just extract and run. You can extract it with _Archive Manager/File Roller_ or similar tool and run it from any folder without installation.
 
 If you use terminal, make sure to use the right filename in the command below.
 
 ```bash
-tar -xzf membrane-kymograph-v0.0.4-linux-x64.tar.gz
-cd membrane-kymograph-v0.0.4-linux-x64
+tar -xzf membrane-kymograph-v0.0.7-linux-x64.tar.gz
+cd membrane-kymograph-v0.0.7-linux-x64
 ./membrane-kymograph/membrane-kymograph
 ```
 
