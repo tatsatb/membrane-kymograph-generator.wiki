@@ -20,7 +20,7 @@
 
 ## More Links
 * [Source Code](https://github.com/tatsatb/membrane-kymograph-generator)
-* [Preprint](https://doi.org/10.64898/2026.02.11.705379)
+* [Publication](https://doi.org/10.1093/bioinformatics/btag400)
 * [Report an Issue](https://github.com/tatsatb/membrane-kymograph-generator/issues)
 * [Start a Discussion](https://github.com/tatsatb/membrane-kymograph-generator/discussions)
 

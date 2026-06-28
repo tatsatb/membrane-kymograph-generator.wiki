@@ -1,6 +1,7 @@
 # Membrane Kymograph Generator Documentation
 
-[![DOI](https://img.shields.io/badge/DOI-10.64898%2F2026.02.11.705379-ae363b?style=for-the-badge)](https://doi.org/10.64898/2026.02.11.705379) 
+[![DOI](https://img.shields.io/badge/DOI-10.1093%2Fbioinformatics%2Fbtag400-3b7ba0?style=for-the-badge)](https://doi.org/10.1093/bioinformatics/btag400)
+[![PMID](https://img.shields.io/badge/PMID-42316814-bd2736?style=for-the-badge)](https://pubmed.ncbi.nlm.nih.gov/42316814/)
 
 Welcome to the Membrane Kymograph Generator documentation! This free and open-source cross-platform tool helps you create and analyze membrane kymographs from live-cell time-lapse microscopy images.
 
@@ -63,23 +64,22 @@ This page provides an overview of the documentation structure and quick links to
 ## Citation
 
 
-If you use this software in your research, please cite the following preprint:
+If you use this software in your research, please cite the following publication:
 
-> Tatsat Banerjee, Bedri Abubaker-Sharif, Peter N Devreotes, Pablo A Iglesias. “Membrane Kymograph Generator: A cross-platform GUI software for automated generation and analysis of kymographs along dynamic cell boundaries”, bioRxiv, 2026, 2026.02.11.705379. DOI: [10.64898/2026.02.11.705379](https://doi.org/10.64898/2026.02.11.705379).
+> Tatsat Banerjee, Bedri Abubaker-Sharif, Peter N Devreotes, Pablo A Iglesias, "Membrane Kymograph Generator: a cross-platform GUI software for automated generation and analysis of kymographs along dynamic cell boundaries", _Bioinformatics_, Volume 42, Issue 6, btag400 (2026). DOI: [10.1093/bioinformatics/btag400](https://doi.org/10.1093/bioinformatics/btag400). PMID: [42316814](https://pubmed.ncbi.nlm.nih.gov/42316814/). PMCID: [PMC13310011](https://pmc.ncbi.nlm.nih.gov/articles/PMC13310011/).
 
 You can use the following BibTeX entry: 
 
 ```bibtex
-@article {Banerjee2026membrane,
-	author = {Banerjee, Tatsat and Abubaker-Sharif, Bedri and Devreotes, Peter N and Iglesias, Pablo A},
-	title = {Membrane Kymograph Generator: A cross-platform GUI software for automated generation and analysis of kymographs along dynamic cell boundaries},
-	elocation-id = {2026.02.11.705379},
-	year = {2026},
-	doi = {10.64898/2026.02.11.705379},
-	publisher = {Cold Spring Harbor Laboratory},
-	URL = {https://www.biorxiv.org/content/early/2026/02/13/2026.02.11.705379},
-	eprint = {https://www.biorxiv.org/content/early/2026/02/13/2026.02.11.705379.full.pdf},
-	journal = {bioRxiv}
+@article{Banerjee2026membrane,
+title={Membrane Kymograph Generator: a cross-platform GUI software for automated generation and analysis of kymographs along dynamic cell boundaries},
+author={Banerjee, Tatsat and Abubaker-Sharif, Bedri and Devreotes, Peter N and Iglesias, Pablo A},
+journal={Bioinformatics},
+volume={42},
+number={6},
+pages={btag400},
+year={2026},
+PMID={42316814}
 }
 
 ```
